@@ -1,0 +1,4 @@
+repository "delivery 2025-07-29_11-19-10/delivery@13469720879815@cloud"
+  path "/"
+    br "/main"
+    co "/main"
